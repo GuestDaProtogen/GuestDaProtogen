@@ -1,4 +1,4 @@
-<img src="https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:eiwqtbipnsq7nq3mpyxacvit/bafkreiag7aozaywcwitszexbr7p6qo5rorsbxkuz2nbmvh43ksp4p2ctha@jpeg" alt="guestdaprotogen" /> </p>
+<img src="./compressed.png" alt="guestdaprotogen" /> </p>
 
 
 <h1 align="center">Hi, I'm GuestDaProtogen</h1>
