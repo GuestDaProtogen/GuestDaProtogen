@@ -1,5 +1,8 @@
 <img src="./compressed.png" alt="guestdaprotogen" /> </p>
 
+<p align="center">
+  <img src="./pfpnew.png&w=200&h=200&fit=cover&mask=circle" alt="GuestDaProtogen profile picture" width="200" height="200" />
+</p>
 
 <h1 align="center">Hi, I'm GuestDaProtogen</h1>
 <h3 align="center">I am Electronic & Computer Hobbyist</h3>
